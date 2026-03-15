@@ -1,0 +1,75 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.4.0">
+  <diagram name="Page-1" id="w6Elxs4_Pke3_l0tCZNI">
+    <mxGraphModel dx="786" dy="544" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Owner selects vehicle to add records&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-4" edge="1" parent="1" source="TJF4yI6-f-WFwOWDlqdC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=19;exitDy=44.1;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="80" as="sourcePoint" />
+            <mxPoint x="400" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-2" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.74;dx=21;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="40" width="70" x="360" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Angular loads dropdown data,&lt;span style=&quot;background-color: transparent;&quot;&gt;(GET /vehicles, /drivers, /clients)&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="130" x="335" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div&gt;Owner Fills Form&lt;/div&gt;&lt;div&gt;Selects Vehicle, Driver, Client&lt;/div&gt;&lt;div&gt;Enters dieselSpent, billAmount&lt;/div&gt;&lt;div&gt;Clicks Submit&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="240" x="280" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-7" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="40" width="70" x="365" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-8" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="60" width="70" x="360" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Angular Sends POST /daily-record&#xa;(with vehicleId, driverId, clientId)" vertex="1">
+          <mxGeometry height="60" width="250" x="280" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-10" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="70" x="355" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Node Controller Receives Request&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="280" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Validate Required Fields&lt;/div&gt;&lt;div&gt;Check ObjectIds&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="240" x="280" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-13" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="60" width="70" x="355" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-14" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="60" width="70" x="360" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-15" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="355" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-17" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.67;dx=20;notch=0;" value="Yes" vertex="1">
+          <mxGeometry height="60" width="100" x="435" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-18" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="520" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Create DailyRecord Document" vertex="1">
+          <mxGeometry height="60" width="120" x="495" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-20" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="NO" vertex="1">
+          <mxGeometry height="100" width="70" x="360" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="TJF4yI6-f-WFwOWDlqdC-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Return 400 Error" vertex="1">
+          <mxGeometry height="60" width="120" x="335" y="910" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
